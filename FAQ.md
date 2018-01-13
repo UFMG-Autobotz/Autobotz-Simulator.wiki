@@ -25,3 +25,7 @@ This is a [Gazebo bug](https://bitbucket.org/osrf/gazebo/issues/1778/internal-fu
 ---
 
 > Why am i getting `Warning [parser.cc:437] Converting a deprecated SDF source[data-string].` when I open gazebo?
+
+This is also a [Gazebo bug](https://bitbucket.org/osrf/gazebo/issues/2202/gazebo7-visualplugins-are-deprecated) already corrected on newer versions of the simulator. It happens when we use a visual plugin. You can ignore this warning since it doesn't cause any problem.
+
+---
