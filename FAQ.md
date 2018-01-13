@@ -20,4 +20,8 @@ If none of these work, ask the person who did the world you're trying to open an
 
 > Why am i getting `[Err] [Scene.cc:2927] Light [sun] not found. Use topic ~/factory/light to spawn a new light.`  when I open gazebo?
 
+This is a [Gazebo bug](https://bitbucket.org/osrf/gazebo/issues/1778/internal-functions-misusing-light-topics). We are not sure of why and when it happens but Gazebo eventually creates a new light so it doesn't interfere with the simulations.
+
+---
+
 > Why am i getting `Warning [parser.cc:437] Converting a deprecated SDF source[data-string].` when I open gazebo?
