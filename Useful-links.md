@@ -1,5 +1,5 @@
 * [Gazebo tutorials](http://gazebosim.org/tutorials)
-* [Gazebo API Documentation](https://osrf-distributions.s3.amazonaws.com/gazebo/api/dev/index.html)
+* [Gazebo API Documentation](https://osrf-distributions.s3.amazonaws.com/gazebo/api/7.1.0/index.html)
 * [Gazebo Models Repository](https://bitbucket.org/osrf/gazebo_models/src/220aa60a2eaa?at=default)
 * [SDF Specifications](http://sdformat.org/spec)
 * [SDF API Reference](http://osrf-distributions.s3.amazonaws.com/sdformat/api/3.0/index.html)
