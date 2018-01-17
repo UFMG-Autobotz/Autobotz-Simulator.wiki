@@ -5,4 +5,5 @@
 * [SDF API Reference](http://osrf-distributions.s3.amazonaws.com/sdformat/api/3.0/index.html)
 * [ROS Standard Messages](http://wiki.ros.org/std_msgs)
 * [ROS Common Messages](http://wiki.ros.org/common_msgs)
+* [Change colors on bash](https://misc.flogisoft.com/bash/tip_colors_and_formatting)
 
